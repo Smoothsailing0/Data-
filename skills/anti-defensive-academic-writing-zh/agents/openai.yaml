@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文学术防御性写作修复"
+  short_description: "识别并修复中文社科论文中的防御性表达"
+  default_prompt: "Use $anti-defensive-academic-writing-zh to diagnose and rewrite defensive Chinese academic prose without inventing evidence."
+policy:
+  allow_implicit_invocation: true
